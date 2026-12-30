@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey, I'm Abdul Hadi 👋
 
-<!--
-**Dev-with-AbdulHadi/Dev-with-AbdulHadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Full-Stack Developer passionate about building practical web applications and learning through hands-on projects.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- Currently learning and building with Python and FastAPI.
+- Exploring backend development, APIs, and databases.
+- Improving my frontend skills with HTML, CSS, and JavaScript.
+- Learning Git and GitHub through real projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+**Languages & Frameworks**
+
+Python · JavaScript · HTML · CSS · FastAPI
+
+**Tools & Technologies**
+
+PostgreSQL · SQLite · Neon · Vercel · Git · GitHub · VS Code
+
+### 📌 Featured Projects
+
+- **[Portfolio](https://dev-with-abdulhadi.github.io/Portfolio/)** — My personal developer portfolio.
+- **[BeruniTasks](https://github.com/Dev-with-AbdulHadi/BeruniTasks)** — A task-management application built with FastAPI and JavaScript.
+
+### 📫 Connect With Me
+
+- GitHub: [@Dev-with-AbdulHadi](https://github.com/Dev-with-AbdulHadi)
+
+---
+
+*Learning, building, and improving one project at a time.*
